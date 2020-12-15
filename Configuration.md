@@ -8,7 +8,7 @@
 5. [Workspaces](#workspaces) (Optional)
 6. [Time](#time) (Optional)
 7. [Launcher](#launcher) (Optional)
-8. [Deprecated / Being deprecated](#deprecated-/-being-deprecated)
+8. [Deprecated / Being deprecated](#deprecated--being-deprecated)
 
 
 ## example config
