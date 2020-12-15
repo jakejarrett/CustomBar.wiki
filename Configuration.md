@@ -37,7 +37,6 @@
         "click": true
     },
     "launcher": {
-        
         "click": true,
         "color": "hotpink"
     }
